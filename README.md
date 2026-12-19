@@ -1,13 +1,14 @@
-## 🙋‍♂️ Introducing Myself
+## Introducing Myself
 ***
 ![alt text](https://github.com/Munashe22/Munashe22/blob/main/github_readme_header.png?raw=true)
 
-Hello, I'm Munashe. I am a Data Scientist with expertise in Machine Learning and Data Analytics. 
+Hello, I'm Munashe. I am a Data Scientist focused on applied AI: agentic LLM systems, deep learning, and large-scale data analysis, with a background in management consulting and analytics.
 
-- Querying data using SQL and scraping using APIs
-- Exploratory Data Analysis using Python or R
-- Machine Learning / Deep Learning / Computer Vision using Python (PyTorch)
-- Developing dashboards on Tableau and Power BI
+- Building agentic and retrieval-augmented (RAG) LLM systems with LangGraph, Amazon Bedrock and Glean, including verification of claims against cited sources
+- Training and evaluating deep learning, computer vision and reinforcement learning models in Python (PyTorch)
+- Processing large datasets with Spark (PySpark) on AWS, and shipping the results as Streamlit dashboards
+- Statistical modeling and experiment design in Python and R (regression, forecasting, boosting)
+- SQL and API data collection, with dashboards in Tableau, Power BI and Metabase
 
 # Projects
 
