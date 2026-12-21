@@ -16,6 +16,7 @@ Hello, I'm Munashe. I am a Data Scientist focused on applied AI: agentic LLM sys
 
 When reinforcement learning improves a policy, it either does more often what it could already do (reliability) or learns to reach what it effectively couldn't before (capability). Success rate and pass@k can't tell the two apart. Capsplit splits a policy's gain into those two parts at a stated sampling budget, tested exactly in grid worlds and a small sequence task, then on a 0.5B language model. The method recovered all 624 planted answers, though that check isn't blind, and the language-model result was inconclusive. See the team project,
 [Project Repo](https://github.com/Munashe22/Capsplit)
+<a href="https://github.com/Munashe22/Capsplit/blob/main/report/final_report.pdf" style="color:blue;">Read The Paper</a>
 
 ### Do Gen Z Have It Tough? The U.S. Economy Over the Years
 
