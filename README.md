@@ -18,6 +18,12 @@ When reinforcement learning improves a policy, it either does more often what it
 [Project Repo](https://github.com/Munashe22/Capsplit)
 <a href="https://github.com/Munashe22/Capsplit/blob/main/report/final_report.pdf" style="color:blue;">Read The Paper</a>
 
+### ACLED-Mapped: How Many People Live Near Fatal Conflict?
+
+A scalable spatial analysis of civilian exposure to fatal armed conflict, built to update ACLED's Conflict Exposure Calculator with newer population data. The pipeline joins geocoded conflict events to high-resolution population grids (WorldPop and GHS-POP) using PySpark on AWS, then estimates how many people live within 1, 2, or 5 km of fatal events each year, and how sensitive those estimates are to event-location precision and buffer size. Case study: Myanmar, 2020–2025. Includes a demo interactive Streamlit dashboard.
+<a href="https://munashe22.github.io/ACLED-Mapped-Report/" style="color:blue;">Read The Report</a>
+[Project Repo](https://github.com/Munashe22/ACLED-Mapped)
+
 ### Do Gen Z Have It Tough? The U.S. Economy Over the Years
 
 An evidence-driven mini-analysis examining whether Gen Z (born ~1997–2012) faces worse economic prospects than prior generations. Using historical data, the project compares three core needs—healthcare, housing, and food security—across generations (1960–present) to assess whether Gen Z is worse off; findings point to worsening housing affordability, unequal healthcare burdens, and persistent food insecurity for vulnerable groups.
