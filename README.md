@@ -12,6 +12,11 @@ Hello, I'm Munashe. I am a Data Scientist focused on applied AI: agentic LLM sys
 
 # Projects
 
+### Capsplit: Did Reinforcement Learning Teach the Model Something New?
+
+When reinforcement learning improves a policy, it either does more often what it could already do (reliability) or learns to reach what it effectively couldn't before (capability). Success rate and pass@k can't tell the two apart. Capsplit splits a policy's gain into those two parts at a stated sampling budget, tested exactly in grid worlds and a small sequence task, then on a 0.5B language model. The method recovered all 624 planted answers, though that check isn't blind, and the language-model result was inconclusive. See the team project,
+[Project Repo](https://github.com/Munashe22/Capsplit)
+
 ### Do Gen Z Have It Tough? The U.S. Economy Over the Years
 
 An evidence-driven mini-analysis examining whether Gen Z (born ~1997–2012) faces worse economic prospects than prior generations. Using historical data, the project compares three core needs—healthcare, housing, and food security—across generations (1960–present) to assess whether Gen Z is worse off; findings point to worsening housing affordability, unequal healthcare burdens, and persistent food insecurity for vulnerable groups.
