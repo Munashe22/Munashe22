@@ -10,6 +10,14 @@ Hello, I'm Munashe. I am a Data Scientist focused on applied AI: agentic LLM sys
 - Statistical modeling and experiment design in Python and R (regression, forecasting, boosting)
 - SQL and API data collection, with dashboards in Tableau, Power BI and Metabase
 
+# Tools
+
+- Languages: Python, R, SQL
+- GenAI and agents: LangGraph, Amazon Bedrock, Glean; RAG and agentic RAG; agent evaluation and observability (Langfuse); claim verification and guardrails
+- ML: PyTorch, scikit-learn; deep learning, computer vision, reinforcement learning
+- Data engineering: PySpark, dbt, AWS (S3, Spark clusters), H3 geospatial indexing, Git, Docker
+- Visualization: Tableau, Power BI, Metabase, Streamlit
+
 # Projects
 
 ### DevAccess: Can an Agent Give Swahili Speakers Cited Answers From English Development Data?
@@ -49,14 +57,6 @@ The project investigates survival patterns in breast and cervical cancer using d
 The world changed dramatically during and after the COVID-19 pandemic: dramatic shifts to online platforms, growing distrust of traditional news media, rising reliance on social media, and self-reinforcing negative feedback loops from recommendation algorithms. These changes raise an important research question: how is the news landscape evolving in the U.S. compared with the rest of the world? News headlines are among the most influential aspects of journalism. They shape a reader’s first impressions, guide opinions, and circulate through news recommendation algorithms. Unfortunately, this increasing reliance on headlines has also been exploited to inject or reinforce media biases.
 <a href="https://github.com/Munashe22/Sentiment-and-Bias-in-Headlines/blob/main/eda/sentiment.png" style="color:purple;">See a viz</a>
 [Project Repo](https://github.com/Munashe22/Sentiment-and-Bias-in-Headlines)
-
-# Tools
-
-- Languages: Python, R, SQL
-- GenAI and agents: LangGraph, Amazon Bedrock, Glean; RAG and agentic RAG; agent evaluation and observability (Langfuse); claim verification and guardrails
-- ML: PyTorch, scikit-learn; deep learning, computer vision, reinforcement learning
-- Data engineering: PySpark, dbt, AWS (S3, Spark clusters), H3 geospatial indexing, Git, Docker
-- Visualization: Tableau, Power BI, Metabase, Streamlit
 
 # Connect with me
 
