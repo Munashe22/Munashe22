@@ -14,13 +14,13 @@ Hello, I'm Munashe. I am a Data Scientist focused on applied AI: agentic LLM sys
 
 ### DevAccess: Can an Agent Give Swahili Speakers Cited Answers From English Development Data?
 
-Much of the public record on development is published in English and split between long reports and separate datasets, so people who work in Swahili, for example, can't easily use it. DevAccess is a multi-agent system, built in LangGraph, that answers Swahili questions with cited Swahili answers. A Supervisor coordinates four agents that plan the request, retrieve from the UN SDG database, World Bank climate data and project reports, and check each drafted claim against its evidence before it is shown. On 50 held-out questions it passed 43 (86%) against 36 (72%) for each RAG baseline. In progress: replacing the fixed retrieval route with model-driven tool use. See the team project,
+Much of the public record on development is published in English and split between long reports and separate datasets, so people who work in Swahili, for example, can't easily use it. DevAccess is a multi-agent system, built in LangGraph, that answers Swahili questions with cited Swahili answers. A Supervisor coordinates four agents that plan the request, retrieve from the UN SDG database, World Bank climate data and project reports, and check each drafted claim against its evidence before it is shown. On 50 held-out questions it passed 43 (86%) against 36 (72%) for each RAG baseline. In progress: replacing the fixed retrieval route with model-driven tool use.
 [Project Repo](https://github.com/Munashe22/DevAccess)
 <a href="https://github.com/Munashe22/DevAccess/blob/main/deliverables/poster/DevAccess-poster.pdf" style="color:blue;">See The Poster</a>
 
 ### Capsplit: Did Reinforcement Learning Teach the Model Something New?
 
-When reinforcement learning improves a policy, it either does more often what it could already do (reliability) or learns to reach what it effectively couldn't before (capability). Success rate and pass@k can't tell the two apart. Capsplit splits a policy's gain into those two parts at a stated sampling budget, tested exactly in grid worlds and a small sequence task, then on a 0.5B language model. The method recovered all 624 planted answers, though that check isn't blind, and the language-model result was inconclusive. See the team project,
+When reinforcement learning improves a policy, it either does more often what it could already do (reliability) or learns to reach what it effectively couldn't before (capability). Success rate and pass@k can't tell the two apart. Capsplit splits a policy's gain into those two parts at a stated sampling budget, tested exactly in grid worlds and a small sequence task, then on a 0.5B language model. The method recovered all 624 planted answers, though that check isn't blind, and the language-model result was inconclusive.
 [Project Repo](https://github.com/Munashe22/Capsplit)
 <a href="https://github.com/Munashe22/Capsplit/blob/main/report/final_report.pdf" style="color:blue;">Read The Paper</a>
 
