@@ -53,8 +53,10 @@ The world changed dramatically during and after the COVID-19 pandemic: dramatic 
 # Tools
 
 - Languages: Python, R, SQL
-- Visualization: Tableau, Power BI, Metabase
-- Cloud: AWS, Google Cloud, Microsoft Azure
+- GenAI and agents: LangGraph, Amazon Bedrock, Glean; RAG and agentic RAG; agent evaluation and observability (Langfuse); claim verification and guardrails
+- ML: PyTorch, scikit-learn; deep learning, computer vision, reinforcement learning
+- Data engineering: PySpark, dbt, AWS (S3, Spark clusters), H3 geospatial indexing, Git, Docker
+- Visualization: Tableau, Power BI, Metabase, Streamlit
 
 # Connect with me
 
